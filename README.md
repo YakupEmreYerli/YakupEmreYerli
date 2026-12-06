@@ -26,6 +26,7 @@ More on [yakupemreyerli.com](https://yakupemreyerli.com/projects/).
 - **[tray-grid](https://github.com/YakupEmreYerli/tray-grid)**: Windows-style hidden tray icon grid for KDE Plasma 6. Talks to tray apps over D-Bus like Plasma's own tray, so Electron, Qt and GTK apps all show up and update live.
 - **[headmap](https://github.com/YakupEmreYerli/headmap)**: browser extension that shows the title, meta tags and H1–H6 outline of any page at a glance, warns about missing or skipped headings and copies it all as a table.
 
+Smaller pieces: the matching login and lock screen themes [yakupemre-sddm](https://github.com/YakupEmreYerli/yakupemre-sddm) and [yakupemre-lockscreen](https://github.com/YakupEmreYerli/yakupemre-lockscreen).
 
 ## Open-source contributions
 
